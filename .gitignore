@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.vercel/
+.env
+src/node_modules/
+src/dist/
